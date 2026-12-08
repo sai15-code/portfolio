@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Screen Stories concept artwork</title>
+  <desc id="desc">Illustrative portfolio cover art, not an application screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24201b"/><stop offset="1" stop-color="#10100f"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#F27666" stop-opacity=".27"/><stop offset="1" stop-color="#F27666" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1220" cy="500" r="410" fill="url(#glow)"/>
+  <path d="M0 835 570 265" stroke="#fff" stroke-opacity=".035" stroke-width="1"/>
+  <path d="M0 915 650 265" stroke="#fff" stroke-opacity=".035" stroke-width="1"/>
+  <path d="M0 995 730 265" stroke="#fff" stroke-opacity=".035" stroke-width="1"/>
+  <text x="100" y="122" fill="#F27666" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">INTERFACE / FILM</text>
+  <path d="M100 155h420" stroke="#F27666" stroke-opacity=".55"/>
+  <text x="100" y="690" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="106" font-weight="600" letter-spacing="-5">Screen</text>
+  <text x="100" y="805" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="106" font-weight="600" letter-spacing="-5">Stories</text>
+  <text x="104" y="900" fill="#aaa69d" font-family="Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="4">CONCEPT COVER · NOT A SCREENSHOT</text>
+  <circle cx="1220" cy="500" r="220" fill="#11100f" fill-opacity=".55" stroke="#F27666" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="1220" cy="500" r="180" fill="none" stroke="#F27666" stroke-opacity=".2" stroke-width="1"/>
+  <g fill="none" stroke="#F27666" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M1095 405h250v181h-250z"/><path d="M1095 405l46 0 99 181h-46zM1222 405l46 0-99 181h-46z"/><path d="M1100 616h241"/></g>
+  <circle cx="1406" cy="344" r="7" fill="#F27666"/>
+</svg>
