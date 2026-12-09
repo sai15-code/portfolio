@@ -295,6 +295,9 @@ function Navbar({ currentView, onNavigate }) {
             </li>
           </ul>
 
+          <a className="nav-tech-picks" href="/tech-picks" target="_blank" rel="noopener noreferrer" onClick={closeMenu}>
+            Tech Picks <ArrowUpRight size={15} aria-hidden="true" />
+          </a>
           <a
             className="nav-contact"
             href="#contact"

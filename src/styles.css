@@ -327,6 +327,28 @@ img {
   transition: all var(--motion-fast) ease;
 }
 
+.nav-tech-picks {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+  padding: 8px 15px;
+  border: 1px solid var(--line-orange);
+  border-radius: var(--radius-full);
+  background: rgba(255, 107, 0, 0.055);
+  color: var(--orange-light);
+  font-size: 12px;
+  font-weight: 650;
+  transition: background var(--motion-fast) ease, box-shadow var(--motion-fast) ease, transform var(--motion-fast) ease;
+}
+
+.nav-tech-picks:hover {
+  background: rgba(255, 107, 0, 0.12);
+  box-shadow: 0 0 18px rgba(255, 107, 0, 0.16);
+  transform: translateY(-1px);
+}
+
 .nav-contact:hover {
   border-color: var(--line-orange);
   background: rgba(255, 107, 0, 0.08);
@@ -2099,6 +2121,8 @@ img {
     display: flex;
     animation: menu-enter 220ms var(--ease-premium) both;
   }
+
+  .nav-tech-picks { width: 100%; }
 
   @keyframes menu-enter {
     from { opacity: 0; transform: translateY(-6px); }

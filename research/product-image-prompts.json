@@ -1,0 +1,36 @@
+{
+  "createdAt": "2026-12-08",
+  "mode": "Built-in image_gen tool",
+  "usage": "Original category illustrations, not photographs or exact representations of the named commercial products. User approved clearly labelled illustrations where licensed product photos were unavailable.",
+  "output": "900 × 600 JPEG, quality 85, derived from generated PNG originals.",
+  "images": {
+    "headphones": {
+      "image": "public/images/tech-picks/headphones-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: generic wireless on-ear headphones, black oval earcups, padded headband, three-quarter isometric view, centered and fully visible with ample whitespace. Warm off-white background #efede8, charcoal shapes, restrained burnt-orange accent line, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Landscape 3:2 composition. No text, no logo, no watermark, no specifications, no exact commercial product replica. Output is a category illustration, not a photograph or evidence of any real product features."
+    },
+    "laptop-stand": {
+      "image": "public/images/tech-picks/laptop-stand-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: a generic folding laptop riser, dark metal angled open frame and two supporting rails, no laptop, three-quarter isometric view. Centered, fully visible, generous whitespace. Landscape 3:2 composition, warm off-white background #efede8, charcoal shapes, restrained burnt-orange accents, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Match a consistent illustration series. No text, no brand or logo, no watermark, no specifications, no exact commercial product replica. This is a category illustration, not a photograph or evidence of real product features."
+    },
+    "portable-ssd": {
+      "image": "public/images/tech-picks/portable-ssd-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: a generic compact rounded rectangular external SSD, charcoal textured surface, short USB cable beside it, three-quarter isometric view. Centered, fully visible, generous whitespace. Landscape 3:2 composition, warm off-white background #efede8, charcoal shapes, restrained burnt-orange accents, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Match a consistent illustration series. No text, no brand or logo, no watermark, no specifications, no exact commercial product replica. This is a category illustration, not a photograph or evidence of real product features."
+    },
+    "smart-plug": {
+      "image": "public/images/tech-picks/smart-plug-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: a generic white smart wall plug for an Indian desk, three round socket openings and a subtle orange power symbol, three-quarter isometric view. Centered, fully visible, generous whitespace. Landscape 3:2 composition, warm off-white background #efede8, charcoal shapes, restrained burnt-orange accents, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Match a consistent illustration series. No text, no brand or logo, no watermark, no specifications, no exact commercial product replica. This is a category illustration, not a photograph or evidence of real product features."
+    },
+    "power-bank": {
+      "image": "public/images/tech-picks/power-bank-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: a generic compact power bank, charcoal rounded rectangular case with one small USB-C opening, short cable beside it, three-quarter isometric view. Centered, fully visible, generous whitespace. Landscape 3:2 composition, warm off-white background #efede8, charcoal shapes, restrained burnt-orange accents, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Match a consistent illustration series. No text, no brand or logo, no watermark, no specifications, no exact commercial product replica. This is a category illustration, not a photograph or evidence of real product features."
+    },
+    "usb-charger": {
+      "image": "public/images/tech-picks/usb-charger-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: a generic white compact USB-C wall charger with two round pins and a neatly curved USB-C cable beside it, three-quarter isometric view. Centered, fully visible, generous whitespace. Landscape 3:2 composition, warm off-white background #efede8, charcoal shapes, restrained burnt-orange accents, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Match a consistent illustration series. No text, no brand or logo, no watermark, no specifications, no exact commercial product replica. This is a category illustration, not a photograph or evidence of real product features."
+    },
+    "calculator": {
+      "image": "public/images/tech-picks/calculator-illustration.jpg",
+      "prompt": "Create one premium editorial vector-style raster illustration for a black-and-orange technology recommendation card. Subject: a generic scientific calculator with a blank gray LCD panel, orderly abstract small keys, charcoal body and one orange key, no legible numbers or labels, three-quarter isometric view. Centered, fully visible, generous whitespace. Landscape 3:2 composition, warm off-white background #efede8, charcoal shapes, restrained burnt-orange accents, soft illustrated ground shadow. Flat geometric product illustration with crisp contours, clearly drawn not photographed, tasteful contemporary technology magazine art. Match a consistent illustration series. No text, no brand or logo, no watermark, no specifications, no exact commercial product replica. This is a category illustration, not a photograph or evidence of real product features."
+    }
+  }
+}

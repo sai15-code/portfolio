@@ -1,0 +1,511 @@
+[
+  {
+    "query": "site:amazon.in B00EU6TXC6",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": []
+  },
+  {
+    "query": "site:amazon.in B087QZVQJX",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Anker-PowerExpand-Adapter-Delivery-Ethernet/dp/B087QZVQJX",
+        "title": "Anker 555 USB-C Hub (8-in-1)",
+        "excerpt": "B087QZVQJX. Customer Reviews, 4.3 out of 5 stars 9,631Reviews. Color, Gray. Enclosure Material, Aluminum. Item Dimensions L x W x H, 12.1L x 5.5W x 1.5H ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Anker-%E0%A4%AF%E0%A5%82%E0%A4%8F%E0%A4%B8%E0%A4%AC%E0%A5%80-%E0%A4%B8%E0%A5%80-%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AE%E0%A4%86%E0%A4%88-%E0%A4%9C%E0%A5%80%E0%A4%AC%E0%A5%80%E0%A4%AA%E0%A5%80%E0%A4%8F%E0%A4%B8-%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%8F%E0%A4%B8%E0%A4%A1%E0%A5%80/dp/B087QZVQJX",
+        "title": "Anker 555 यूएसबी-सी हब (8-इन-1), 85W पावर डिलीवरी के साथ, 4K 60 हर्ट्ज ...",
+        "excerpt": "B087QZVQJX. ग्राहक समीक्षा, 5 में से 4.3 स्टार 9,606समीक्षा. कलर, ग्रे(स्लेटी). सामग्री ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0C5JQ68FY",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Portable-Protection-Compatible-Warranty-SDSSDE30-1T00-G26/dp/B0C5JQ68FY",
+        "title": "Sandisk 1TB Portable SSD SDSSDE30-1T00-G26",
+        "excerpt": "SANDISK 1TB Portable SSD, 800MB/s R, USB 3.2 Gen 2, Rugged SSD with Upto 2 Meter Drop Protection, Type-C to Type-A Cable, PC & Mac Compatible, 3 Y Warranty, ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/SANDISK-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A4%A8-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%BF%E0%A4%AC%E0%A4%B2-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A4%B2-SDSSDE30-1T00-G26/dp/B0C5JQ68FY",
+        "title": "SANDISK 1TB पोर्टेबल SSD, 800MB/s R, USB 3.2 Gen 2, रग्ड SSD 2 मीटर तक ...",
+        "excerpt": "SANDISK 1TB पोर्टेबल SSD, 800MB/s R, USB 3.2 Gen 2, रग्ड SSD 2 मीटर तक ड्रॉप प्रोटेक्शन के साथ, टाइप- C से ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B006FEPRO4",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Logitech-K120-Wired-Keyboard-Black/dp/B006FEPRO4",
+        "title": "Buy Logitech K120 Wired Keyboard for Windows, USB Plug-and-Play, Full- ...",
+        "excerpt": "B006FEPRO4. Customer Reviews, 4.3 out of 5 stars 8,834Reviews. Color, Black. Style Name, Classic. Theme, RGB. Item Dimensions L x W x H, 45L x 15.5W x 2.3H ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Logitech-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97-%E0%A4%8F%E0%A4%82%E0%A4%A1-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%AB%E0%A5%81%E0%A4%B2-%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BF%E0%A4%B2-%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A4%BC%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%E0%A4%AE%E0%A4%BE%E0%A4%B2/dp/B006FEPRO4",
+        "title": "Logitech K120 वायर्ड कीबोर्ड Windows के लिए, USB प्लग-एंड-प्ले, फुल-साइज़, ...",
+        "excerpt": "Logitech K120 Wired Keyboard ・ ₹625.00 -21% ₹625 M.R.P.: ₹795.00M.R.P.: ₹795 ・ 3 years warranty बेस्ट सेलर्स ・ 15 ASIN B006FEPRO4 ग्राहक"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B01MQ2A86A",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Logitech-Silent-Wireless-Mouse-Black/dp/B01MQ2A86A",
+        "title": "Logitech M331 Silent Plus Wireless Mouse, 2.4GHz with USB Nano ...",
+        "excerpt": "Silent Plus Wireless Mouse, 2.4GHz with USB Nano Receiver, 1000 DPI Optical Tracking, 3 Buttons, 24 Month Battery Life, PC/Mac/Laptop ... B01MQ2A86A. Measure 91 ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Logitech-910-004914/dp/B01MQ2A86A",
+        "title": "Logitech M331 Silent Plus Wireless Mouse, 2.4GHz with USB Nano ...",
+        "excerpt": "Logitech M331 Silent Plus Wireless Mouse, 2.4GHz with USB Nano Receiver, 1000 DPI Optical Tracking, 3 Buttons, 24 Month Battery Life, PC/Mac/Laptop. B01MQ2A86A"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0B39G23CW",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Logitech-Mechanical-Wireless-Illuminated-Bluetooth/dp/B0B39G23CW",
+        "title": "Buy Logitech MX Mechanical Mini Wireless Illuminated Keyboard with ...",
+        "excerpt": "Office keyboard for quiet productivity, low profile mechanical keyboard with backlighting, linear switches, USB-C; Fluid and quiet mechanical typing: MX ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0BS1PRC4L",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1PRC4L",
+        "title": "Sony WH-CH520 Wireless Bluetooth Headphones On Ear with Mic, Up to ...",
+        "excerpt": "B0BS1PRC4L. Customer Reviews, 4.2 out of 5 stars 33,207Reviews. Impedance Unit of Measure, 100 Ohms. Noise Control, None. Frequency Response, 20 KHz."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Sony-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A5%89%E0%A4%87%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A4%A8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%9F%E0%A5%80-%E0%A4%85%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A5%8D%E0%A4%A1/dp/B0BS1PRC4L",
+        "title": "Sony WH-CH520 वायरलेस ब्लूटूथ हेडफ़ोन कान पर माइक के साथ, 50 घंटे तक ...",
+        "excerpt": "Sony WH-CH520, Wireless On-Ear Bluetooth Headphones with Mic, Upto 50 Hours Playtime, In stock नीला ₹3,499.00 with 42 percent savings₹3,499.00. ASIN B0BS1PRC4L"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B07DFYSGS3",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/C200SI-Earphones-Signature-Multi-Function-Metallic/dp/B07DFYSGS3",
+        "title": "JBL C200SI, Premium in Ear Wired Earphones with Mic, Signature ...",
+        "excerpt": "B07DFYSGS3. Customer Reviews, 4.1 out of 5 stars 55,181Reviews. Impedance Unit of Measure, 16 Ohms. Noise Control, Active Noise Cancellation. Frequency Response ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0FG2QT7H2",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FG2QT7H2",
+        "title": "boAt Rockerz 512 ANC,(~40dB) Hybrid ANC, 80H Battery, 40mm ...",
+        "excerpt": "B0FG2QT7H2. Customer Reviews, 4.2 out of 5 stars 32,242Reviews. Noise Control, Active Noise Cancellation. Audio Driver Type, Dynamic Driver. Audio Driver Size ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0CH3N4D3X",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Tapo-TP-Link-P110-Monitoring-Controller/dp/B0CH3N4D3X",
+        "title": "Tapo P110 16A Wi-Fi Smart Plug with Energy Monitoring",
+        "excerpt": "Tapo P110 16A Wi-Fi Smart Plug with Energy Monitoring, Suitable for High-Power Appliances & Microwave Ovens, Remote Control, Timer & Schedule, Works with Alexa ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Tapo-P110-%E0%A4%AE%E0%A5%89%E0%A4%A8%E0%A4%BF%E0%A4%9F%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B9%E0%A4%BE%E0%A4%88-%E0%A4%AA%E0%A4%BE%E0%A4%B5%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%B5%E0%A5%87%E0%A4%B5/dp/B0CH3N4D3X",
+        "title": "Tapo P110 16A Wi-Fi स्मार्ट प्लग एनर्जी मॉनिटरिंग के साथ, हाई-पावर ...",
+        "excerpt": "B0CH3N4D3X. ग्राहक समीक्षा, 5 में से 4.4 स्टार 3,119समीक्षा. कलर, सफ़ेद. आइटम का आकार D x W x H, 7.9गहराई x ..."
+      },
+      {
+        "url": "https://www.amazon.in/Tapo-Monitoring-Controller-Household-Appliances/dp/B0DKJQJTJT",
+        "title": "Tapo TP-Link P110 Mini 16A Smart Wi-Fi Plug, Energy Monitoring",
+        "excerpt": "Tapo TP-Link P110 Mini 16A Smart Wi-Fi Plug, Energy Monitoring | Controller for Household Appliances ; Buy for ₹1,813 + cashback ; Buy for ₹1,631.70 ; Delivery ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B09ZXD1CX2",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Introducing-Echo-Pop-Smart-speaker-Purple/dp/B09ZXD1CX2",
+        "title": "Amazon Echo Pop| Smart speaker with Alexa and Bluetooth",
+        "excerpt": "Experience hands-free voice control with Alexa smart speaker. Perfect for families, friends, and kids. Get Amazon Echo Pop speaker for your home at best ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Amazon-Bluetooth-%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F-%E0%A4%B8%E0%A4%82%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%BF%E0%A4%A4-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AA/dp/B09ZXD1CX2",
+        "title": "Alexa और Bluetooth के साथ स्मार्ट स्पीकर | फुल साउंड, संतुलित बेस, क्रिस्प ...",
+        "excerpt": "ASIN: B09ZXD1CX2; प्रोडक्ट का मॉडल नंबर: C2H4R9; निर्माता: Amazon; प्रोडक्ट का वज़न: 200 g; आइटम का आकार LxWxH ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0859NF38S",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Xiaomi-Smart-Essential-white-MJDPL01YL/dp/B0859NF38S",
+        "title": "Xiaomi Mi Smart LED Bulb Essential (white and color) MJDPL01YL",
+        "excerpt": "B0859NF38S Unit Count 1.0. H 5.5W x 5.5H Centimeters Material Type Glass Specification Met TUV Shape Bulged White and Colour"
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Xiaomi-MJDPL01YL/dp/B0859NF38S",
+        "title": "Xiaomi Mi Smart LED Bulb Essential (white and color) MJDPL01YL",
+        "excerpt": "Xiaomi Mi Smart LED Bulb Essential (white and color) Brightness adjustment from 80 to 950 lm. ASIN B0859NF38S. Mi LED Smart Bulb (2nd Gen)"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B07TQTSQZ9",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Ambience-Lighting-Adjustable-Rechargeable-Multi-Purpose/dp/B07TQTSQZ9",
+        "title": "Wipro 6W LED Table Lamp with Adjustable Neck",
+        "excerpt": "B07TQTSQZ9. Customer Reviews, 4.3 out of 5 stars 5,764Reviews. Finish Types, Polished. Shade Color, White. Style, Modern. Colour, multicolor. Shape, Oval. Item ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/wipro-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%BF%E0%A4%8F%E0%A4%82%E0%A4%B8-%E0%A4%8F%E0%A4%A1%E0%A4%9C%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%BF%E0%A4%AC%E0%A4%B2/dp/B07TQTSQZ9",
+        "title": "wipro 6W LED टेबल लैंप 3 ग्रेड डिमिंग के साथ, एम्बिएंस लाइटिंग, एडजस्टेबल नेक ...",
+        "excerpt": "B07TQTSQZ9. ग्राहक समीक्षा, 5 में से 4.3 स्टार 5,764समीक्षा. फ़िनिश का प्रकार, पॉलिश किया हुआ. शेड ..."
+      },
+      {
+        "url": "https://www.amazon.in/Philips-48042-3-Watt-Bedside-Light/dp/B01L1MAFSM",
+        "title": "Philips 3 Watt Aluminium Bedside Light, Warm White, Standard",
+        "excerpt": "Philips 3 Watt Aluminium Bedside Light, Warm White, Lamp Type Mood Light Includes: LED Bedside Light Wattage: 3 watts Warranty: 1 year /Ambience-Lighting- ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B07N8RQ6W7",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Portronics-POR-122-MODESK-Universal-Mobile/dp/B07N8RQ6W7",
+        "title": "Portronics MODESK Universal Mobile Holder Stand",
+        "excerpt": "Universal Mobile Holder Stand with Metal Body, Anti Skid Design, Light Weight … with size up to 7 inches. ASIN B07N8RQ6W7. Measure 122 Grams Enclosure Material ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Portronics-MODESK-%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A4%B2-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%A8/dp/B07N8RQ6W7",
+        "title": "Portronics MODESK यूनिवर्सल मोबाइल होल्डर स्टैंड मेटल बॉडी के साथ, ...",
+        "excerpt": "Portronics MODESK यूनिवर्सल मोबाइल होल्डर. ASIN B07N8RQ6W7 ग्राहक समीक्षा 5 में से 4.2 स्टार 33,011समीक्षा … आकार 10 x 8 x 7 सेंटीमीटर"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0B164SLTC",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/IKEA-PL%C3%96JA-White-Transparent-65x45/dp/B0B164SLTC",
+        "title": "IKEA PLÖJA Desk Pad, White/Transparent, 65x45 cm with ...",
+        "excerpt": "Crafted from durable polyethylene and EVA plastic. B0B164SLTC. Size 65x45 cm Colour White/Transparent Item Shape Rectangular"
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80-V%C3%85RFEST-%E0%A4%A8%E0%A5%88%E0%A4%AA%E0%A4%95%E0%A4%BF%E0%A4%A8-%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC%E0%A5%80-%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%97%E0%A5%80/dp/B0B164SLTC",
+        "title": "IKEA PLÖJA डेस्क पैड, सफेद/पारदर्शी, VÅRFEST पेपर नैपकिन के साथ 65x45 ...",
+        "excerpt": "B0B164SLTC. ग्राहक समीक्षा, 5 में से 5.0 स्टार 2समीक्षा. आकार, 65x45 cm. कलर, सफेद/पारदर्शी. आइटम का ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0BQLGTCG3",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Charger-Charge-Anker-Samsung-Included/dp/B0BQLGTCG3",
+        "title": "313 USB C Charger with Super Fast Charge 2.0 45W PPS Anker Ace for Samsung Galaxy S22/S22 Ultra/S22+, Note 10/10+/20/S20, Cable Not Included",
+        "excerpt": "Currently unavailable. this item will be back in stock. S23 Ultra in less than an hour. a total of 10 security features. B0BQLGTCG3"
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Anker-A2677/dp/B0BQLGTCG3",
+        "title": "313 USB C Charger with Super Fast Charge 2.0 45W PPS Anker Ace for Samsung Galaxy S22/S22 Ultra/S22+, Note 10/10+/20/S20, Cable Not Included",
+        "excerpt": "Ultra High Speed: The Samsung Galaxy S23 Ultra Max 45W Super Fast Charging 2.0 system can charge your Galaxy S23 Ultra in less than an hour."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0DCNZGW36",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Xiaomi-20000mAh-Charging-Delivery-Supports/dp/B0DCNZGW36",
+        "title": "Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Smart 12 ...",
+        "excerpt": "33W Fast Charging, Compatible with All Smartphones, Short Circuit Protection, Triple Port Charging. ASIN B0DCNZGW36. Measure 440 Grams. Battery Weight 440 Grams"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0083T231O",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Belkin-Essential-F9E400zb1-5MGRY-4-Socket-Protector/dp/B0083T231O",
+        "title": "Belkin 4-Socket Extention Board with Surge Protector Universal ...",
+        "excerpt": "Universal Socket with 5Ft (1.5-Meter) Heavy Duty Cable Overload Protection, Comes with 5 Years Manufacturer Warranty, Grey Color, 350 Volts. ASIN B0083T231O"
+      },
+      {
+        "url": "https://www.amazon.in/Belkin-Essential-Protector-Universal-Television/dp/B0BPRC2ZHD",
+        "title": "Belkin 6-Socket Surge Protector Universal Socket with 6.5Ft (2-Meter ...",
+        "excerpt": "AC power with 3-line protection through all 6 sockets Delivers 2-metre, heavyduty cables. Connects Blu-ray players, Fire TV, Apple TV, PS4, PS3, Xbox"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0846D5CBP",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Casio-FX-991ES-Plus-2nd-Scientific-Calculator/dp/B0846D5CBP",
+        "title": "Casio FX-991ES Plus-2nd Edition Scientific Calculator",
+        "excerpt": "B0846D5CBP. Customer Reviews, 4.5 out of 5 stars 15,714Reviews. Calculator Type, Engineering/Scientific. Power Source, Battery Powered. Screen Size Unit of ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B08XNL93PL",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Portronics-Ruffpad-Re-Writable-15-inch-Handwriting/dp/B08XNL93PL",
+        "title": "Portronics Ruffpad 15 Re-Writable LCD Screen 38.1cm (15-inch) ...",
+        "excerpt": "B08XNL93PL. Customer Reviews, 4.2 out of 5 stars 6,495Reviews. Network Connectivity Technology, USB. Pressure Sensitivity, 4096 Levels. Operating System ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in B0GXWLNG3H",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Wildcraft-Mosaic-Compartment-Laptop-Backpack/dp/B0GXWLNG3H",
+        "title": "Wildcraft Mosaic 2+1 compartment Laptop Backpack for Work and ...",
+        "excerpt": "Wildcraft Mosaic 2+1 compartment Laptop Backpack for Work and Travel| 35 litre Capacity|Premium Fabric| Padded Strap| Orgainzer| Water resistant |Black ..."
+      },
+      {
+        "url": "https://www.amazon.in/-/hi/Wildcraft-%E0%A4%AC%E0%A5%88%E0%A4%95%E0%A4%AA%E0%A5%88%E0%A4%95-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82/dp/B0GXWLNG3H",
+        "title": "Wildcraft Mosaic 2+1 कम्पार्टमेंट लैपटॉप बैकपैक 35L, नीला, कैज़ुअल",
+        "excerpt": "बाहरी मटीरियल. पॉलिएस्टर ; स्टोरेज वॉल्यूम. 35 लीटर ; जल प्रतिरोधी स्तर. जल प्रतिरोधक."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in Logitech C270 webcam",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Logitech-Webcam-C270-1280-pixels/dp/B003PAOAWG",
+        "title": "Logitech Webcam C270 (1280 x 720 pixels)",
+        "excerpt": "HD video calling (1280 x 720 pixels) Up to 3.0 megapixels ,Built-in mic with noise reduction Universal clip fits laptops, LCD or CRT monitors 2-Year"
+      },
+      {
+        "url": "https://www.amazon.in/Logitech-Webcam-C270-Black-960-001063/dp/B01BGBJ8Y0",
+        "title": "Logitech Digital Webcam HD C270 Black, 960-001063",
+        "excerpt": "The Logitech C270 webcam is mainly suitable for video calls and conferences via platforms such as Skype, FaceTime and Hangouts. Resolution 720p Screen Size"
+      },
+      {
+        "url": "https://www.amazon.in/Logitech-960000694-960-000694-3-0MP-Webcam/dp/B008YX4YR0",
+        "title": "Logitech C270 Hd Webcam, 1280 Pixels X 720 Pixels, 1 Mpixel, Black",
+        "excerpt": "Logitech C270 Hd Webcam, Video Capture Resolution 720p. Securely mounts on your monitor or laptop for stable video capture during calls and recordings"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in SanDisk Ultra Dual Drive Go 128GB",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/SanDisk-usb3-2_gen_1-Pendrive-Warranty-SDDDC3-128G-I46PD/dp/B0DNFSSF3F",
+        "title": "SANDISK Ultra Dual Drive Go Type-C 128GB, OTG, Upto 400MB/s ...",
+        "excerpt": "SANDISK Ultra Dual Drive Go is the 2-in-1 flash drive that lets you easily move files between USB Type-C smartphone, tablets, and Mac and USB Type-A computers. ..."
+      },
+      {
+        "url": "https://www.amazon.in/SanDisk-Ultra-Drive-Pendrive-Mobile/dp/B0819ZZK5K",
+        "title": "SanDisk Ultra Dual Drive Go USB Type C Pendrive for Mobile (Black, 128 GB ...",
+        "excerpt": "Memory Storage Capacity. 128 GB ; Hardware Interface. USB ; Special Feature. Lightweight ; Write Speed. 150 ; Read Speed. 150 Megabytes Per Second."
+      },
+      {
+        "url": "https://www.amazon.in/SanDisk-128GB-Ultra-Drive-Type-C/dp/B07YYJRXQR",
+        "title": "SanDisk 128GB Ultra Dual Drive Go USB Type-C Flash Drive, Black",
+        "excerpt": "The 2-in-1 flash drive with a reversible USB Type-C and a traditional Type-A connector. Seamlessly move content between your USB Type-C smartphone, tablets and ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in TP Link Archer T2U Nano",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/TP-Link-Archer-T2U-Nano-Wireless/dp/B07KRCW6LZ",
+        "title": "TP-Link Nano AC600 USB Wi-Fi Adapter(Archer T2U Nano)- 2.4 G ...",
+        "excerpt": "TP-Link Nano AC600 USB Wi-Fi Adapter(Archer T2U Nano)- 2.4G/5G Dual Band Wireless Network Adapter for PC Desktop Laptop, Mini Travel Size, Supports Windows 11, ..."
+      },
+      {
+        "url": "https://www.amazon.in/TP-LINK-Technologies-Co-Archer-Nano/dp/B07PB1X4CN",
+        "title": "TP-LINK Technologies Co., Ltd Archer T2U Nano IEEE 802.11ac Wi-Fi ...",
+        "excerpt": "Archer T2U Nano IEEE 802.11ac Wi-Fi Adapter for Notebook, USB 2.0-600 Mbit/s. Data Transfer Rate 600 Megabits Per Second Size guide. Supports Windows 11/10/8.1 ..."
+      },
+      {
+        "url": "https://www.amazon.in/TP-Link-Adapter-Bluetooth-Receiver-Ethernet/dp/B0BBLYJM64",
+        "title": "TP-Link Nano Ac600 USB Wi-Fi Adapter(Archer T2U Nano)- 2.4 G/ ...",
+        "excerpt": "The Archer T2U Nano receives Wi-Fi signals on two separate bands. Supporting 256QAM technology increases 2.4GHz data rate from 150Mbps to 200Mbps for 33% faster ..."
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in Portronics My Buddy K B00EU6TXC6",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Portronics-My-Buddy-Adjustable-OverHeating/dp/B00EU6TXC6",
+        "title": "Portronics My Buddy K Portable Laptop Stand",
+        "excerpt": "Portable Laptop Stand with Adjustable Height, Foldable, OverHeating Protection. ASIN B00EU6TXC6. Relieves the wrist, neck and spine fatigue caused"
+      },
+      {
+        "url": "https://www.amazon.in/Portronics-Adjustable-Anti-Slip-Collapsible-Lightweight/dp/B0CSWJSC42",
+        "title": "Portronics My Buddy K Lite Foldable Laptop Stand",
+        "excerpt": "Foldable Laptop Stand with Adjustable Heights, Anti-Slip Silicone Pads, Collapsible Design, 5 kg Max Weight, ABS Build, Portable & Lightweight Holder Riser"
+      }
+    ]
+  },
+  {
+    "query": "site:amazon.in Samsung 25W travel adapter EP T2510",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://www.amazon.in/Samsung-Original-Type-C-Adaptor-without/dp/B0D2R2MXXJ",
+        "title": "Samsung Original 25W USB Type-C Travel Adaptor Without Cable ...",
+        "excerpt": "# Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy Tab S/A Series, Galaxy S10/M54/M55/A80/A90/S25/S24, White\n##### Offers\n6. ![](https://m.media-amazon.com/images/G/31/A2I-Convert/mobile/IconFarm/icon-amazon-delivered._CB562550117_.png)\n\n7. ![](https://m.media-amazon.com/images/G/31/A2I-Convert/mobile/IconFarm/Secure-payment._CB650126890_.png)\n\n# About this item\n## Frequently bought together\nThis item:  Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy Tab S/A Series, Galaxy S10/M54/M55/A80/A90/S25/S24, White\n\n# Product Summary: Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy Tab S/A Series, Galaxy S10/M54/M55/A80/A90/S25/S24, White\\\n## Feedback\\\n- [About Amazon](https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer)\\\n- [Careers](https://amazon.jobs/)\\\n- [Amazon Science](https://www.amazon.science/)  \n  \nConnect with Us  \n\\\n- [Facebook](https://www.facebook.com/AmazonIN)\\\n- [Twitter](https://x.com/AmazonIN)\\\n- [Sell on Amazon](https://www.amazon.in/b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C)\\\n- [Amazon Global Selling](https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1)\\\n- [Supply to Amazon](https://supply.amazon.com/?ref_=footer_sta&lang=en-IN)\\\n- [Become an Affiliate](https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc)\\\n- [Advertise Your Products](https://advertising.amazon.in/?ref=Amz.in)\\\n- [Your Account](https://www.amazon.in/gp/css/homepage.html?ref_=footer_ya)\\\n- [Amazon App Download](https://www.amazon.in/gp/browse.html?node=6967393031&ref_=footer_mobapp)\\\n- [Help](https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he)  \n  \n[Amazon India Home](https://www.amazon.in/ref=footer_logo)  \n  \n[English](https://www.amazon.in/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang)  \n  \n[India](https://www.amazon.in/customer-preferences/country?ie=UTF8&preferencesReturnUrl=%2FSamsung-Original-Type-C-Adaptor-without%2Fdp%2FB0D2R2MXXJ&ref_=footer_icp_cp)  \n\\\n- [Privacy Notice](https://www.amazon.in/gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy)\\\n- [Interest-Based Ads](https://www.amazon.in/gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba)  \n  \n© 1996-2026, Amazon.com, Inc. or its affiliates  \n  \n­  \n  \n­"
+      },
+      {
+        "url": "https://www.amazon.in/Samsung-Original-Type-C-Travel-Adaptor/dp/B0D2R3RL1S",
+        "title": "Samsung Original 25W Type-C Travel Adaptor with Cable for Galaxy S10 & ...",
+        "excerpt": "# Product Summary: Samsung Original 25W Type-C Travel Adaptor with Cable for Galaxy S10 & Higher Models & Note Series, Black\n## Feedback\n|  |\n|-|\n| ![](https://m.media-amazon.com/images/G/31/personalization/ybh/loading-4x-gray._CB485916689_.gif) |\n\n- [About Amazon](https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer)\n\nConnect with Us\n\nMake Money with Us\n\n- [Your Account](https://www.amazon.in/gp/css/homepage.html?ref_=footer_ya)\n- [Help](https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he)\n\n[Amazon India Home](https://www.amazon.in/ref=footer_logo)\n\n[English](https://www.amazon.in/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang)"
+      },
+      {
+        "url": "https://www.amazon.in/SAMSUNG-Power-Adapter-EP-T2510-USB-C/dp/B0DR9PYPZH",
+        "title": "SAMSUNG Power Adapter 25W (EP-T2510) with USB-C Cable White",
+        "excerpt": "Model No.: EP-T2510 · Input: 100-240V · Output: PDO : 9V / PPS : 3.3-5.9V or 3.3-11.0V · Interface: USB-C · Compatibility: Galaxy S10 5G, A80, A70 and future ..."
+      }
+    ]
+  },
+  {
+    "query": "Logitech C270 Wikimedia Commons",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Webcam_on_computer_screen.jpg",
+        "title": "File:Webcam on computer screen.jpg - Wikimedia Commons",
+        "excerpt": "## Summary\n|  |  |\n|-|-|\n| DescriptionWebcam on computer screen.jpg | A Logitech C270 HD Webcam, resting on a computer monitor. |"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Fancy_webcam_on_computer_screen.jpg",
+        "title": "File:Fancy webcam on computer screen.jpg",
+        "excerpt": "English: A Logitech C270 HD Webcam, resting on a computer monitor. Date, 24 February 2023. Source, Own work. Author, Peter Placzek. Licensing."
+      }
+    ]
+  },
+  {
+    "query": "Logitech K120 Wikimedia Commons",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Logitech_K120_Keyboard.jpg",
+        "title": "File:Logitech K120 Keyboard.jpg",
+        "excerpt": "A Logitech K120 computer keyboard. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Category:Logitech_keyboards",
+        "title": "Category:Logitech keyboards - Wikimedia Commons",
+        "excerpt": "This category has the following 18 subcategories, K Logitech K120 (12 F) Files are available under licenses specified on their description page."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Category:Computer_keyboards_by_model",
+        "title": "Category:Computer keyboards by model - Wikimedia Commons",
+        "excerpt": "Logitech Cordless Keyboard (Y-RJ20) Logitech K120 (12 F) Files are available under licenses specified on their description page. is available ..."
+      }
+    ]
+  },
+  {
+    "query": "Sony WH-CH520 Wikimedia Commons",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Category:Sony_headphones",
+        "title": "Category:Sony headphones - Wikimedia Commons",
+        "excerpt": "Sony in-ear headphones (21 F) Sony monitor headphones (5 C, 4 F) The following 47 files are in this category, Sony WH-CH510 Bluetooth Over-Ear ..."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sony_WH-CH500-40873.jpg",
+        "title": "File:Sony WH-CH500-40873.jpg - Wikimedia Commons",
+        "excerpt": "Sony WH-CH500 · © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons) · 240 dpi · 240 dpi · Adobe Photoshop Lightroom 6.14 (Windows)."
+      }
+    ]
+  },
+  {
+    "query": "site:commons.wikimedia.org Logitech M331",
+    "checkedAt": "2026-12-08",
+    "method": "Search-index excerpt; no live inventory check",
+    "results": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg",
+        "title": "File:Logitech M331 Silent Mouse.jpg - Wikimedia Commons",
+        "excerpt": "[Jump to content](https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg#bodyContent)\n\n[Original file](https://upload.wikimedia.org/wikipedia/commons/3/39/Logitech_M331_Silent_Mouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)(4,032 × 3,024 pixels, file size: 3.45 MB, MIME type: image/jpeg)\n\n## Summary\n|  |  |\n|-|-|\n| DescriptionLogitech M331 Silent Mouse.jpg | This is image of a silent mouse from Logitech. |\n\n| Camera location | ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WMA_button2b.png/20px-WMA_button2b.png)[22° 35′ 00.91″ N, 88° 27′ 19.48″ E](https://geohack.toolforge.org/geohack.php?pagename=File:Logitech_M331_Silent_Mouse.jpg&params=022.583586_N_0088.455411_E_globe:Earth_type:camera__&language=en) [![Kartographer map based on OpenStreetMap.](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Openstreetmap_logo.svg/20px-Openstreetmap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail)](https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg#/maplink/0) | View this and other nearby images on: [OpenStreetMap](https://wikimap.toolforge.org/?wp=false&cluster=false&zoom=16&lat=022.583586&lon=0088.455411) | [![info](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/OOjs_UI_icon_help.svg/20px-OOjs_UI_icon_help.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail)](https://commons.wikimedia.org/wiki/Commons:Geocoding) 22.583586; 88.455411 |\n\n## File history\n|  | Date/Time | Thumbnail | Dimensions | User | Comment |\n|-|-|-|-|-|-|\n| current | [18:15, 11 February 2021](https://upload.wikimedia.org/wikipedia/commons/3/39/Logitech_M331_Silent_Mouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original) | [![Thumbnail for version as of 18:15, 11 February 2021](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Logitech_M331_Silent_Mouse.jpg/120px-Logitech_M331_Silent_Mouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210211181523)](https://upload.wikimedia.org/wikipedia/commons/3/39/Logitech_M331_Silent_Mouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original) | 4,032 × 3,024 (3.45 MB) | [Anirban1396](https://commons.wikimedia.org/w/index.php?title=User:Anirban1396&action=edit&redlink=1)( [talk](https://commons.wikimedia.org/wiki/User_talk:Anirban1396) | [contribs](https://commons.wikimedia.org/wiki/Special:Contributions/Anirban1396)) | Uploaded a work by Basana Saha from [https://techbullish.com](https://techbullish.com) with UploadWizard |\n\n## Structured data\n### Items portrayed in this file\n#### 22°35'0.910\"N, 88°27'19.480\"E\n[Mark as prominent](https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg#)\n\n[+](https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg#) [−](https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg#)\n\n#### image/jpeg\nFile:Logitech M331 Silent Mouse.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Computer_mouse",
+        "title": "Computer mouse - Wikimedia Commons",
+        "excerpt": "## Logitech mice\n- [![Logitech M331](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Logitech_M331_Silent_Mouse.jpg/120px-Logitech_M331_Silent_Mouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail)](https://commons.wikimedia.org/wiki/File:Logitech_M331_Silent_Mouse.jpg)\n\nLogitech M331"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Computer_mouse?uselang=it",
+        "title": "Computer mouse - Wikimedia Commons",
+        "excerpt": "Computer mouse hand-held device used to move a pointer on a computer. Logitech M331 Logitech M331. Type A USB connector. One of the first ..."
+      }
+    ]
+  }
+]
